@@ -17,10 +17,10 @@
 <manifest>
   <remote name="nulldebris" fetch="https://github.com/NullDebris/" />
   <remote name="nulldebris-gl" fetch="https://gitlab.com/NullDebris/" />
-  <remote name="sfosasteroids" fetch="https://github.com/sfosasteroids/" />
+  <remote name="sfosasteroidspro" fetch="https://github.com/sfosasteroidspro/" />
 
-  <project path="device/nothing/asteroids" name="android_device_nothing_asteroids" remote="sfosasteroids" revision="sailfish" />
-  <project path="hardware/nothing" name="android_hardware_nothing" remote="sfosasteroids" revision="sailfish" />
+  <project path="device/nothing/asteroids" name="android_device_nothing_asteroids" remote="sfosasteroidspro" revision="sailfish" />
+  <project path="hardware/nothing" name="android_hardware_nothing" remote="sfosasteroidspro" revision="sailfish" />
   <project path="vendor/nothing/asteroids" name="proprietary_vendor_nothing_asteroids" remote="nulldebris-gl" revision="lineage-23.2" />
   <project path="packages/apps/ParanoidGlyph" name="packages_apps_ParanoidGlyph" remote="nulldebris" revision="lineage-23.1" />
   <project path="packages/apps/GlyphAdapter" name="packages_apps_GlyphAdapter" remote="nulldebris" revision="15" />
@@ -35,7 +35,7 @@
   <!-- hybris-boot with the asteroids partition map and Qualcomm USB
        peripheral mode in the initrd (branch asteroids, on a16). -->
   <remove-project name="mer-hybris/hybris-boot" />
-  <project path="hybris/hybris-boot" name="hybris-boot" remote="sfosasteroids" revision="asteroids" />
+  <project path="hybris/hybris-boot" name="hybris-boot" remote="sfosasteroidspro" revision="asteroids" />
 
   <!-- hybris-boot's Android.mk makes hybris-hal depend on libui_compat_layer,
        which is defined in libhybris compat/ui. The hybris-23.2 manifest does
@@ -50,7 +50,7 @@
   <project path="vendor/halium/hardware" name="Halium/android_vendor_halium_hardware" remote="github"
            revision="0cc91ec4f596d10810adcaa80af7bb413ab6120f" upstream="halium-16.0" />
 
-  <project path="kernel/nothing/sm7635" name="kernel-nothing-sm7635" remote="sfosasteroids" revision="sailfish" />
-  <project path="kernel/nothing/sm7635-modules" name="kernel-nothing-sm7635-modules" remote="sfosasteroids" revision="sailfish" />
-  <project path="kernel/nothing/sm7635-devicetrees" name="kernel-nothing-sm7635-devicetrees" remote="sfosasteroids" revision="sailfish" />
+  <project path="kernel/nothing/sm7635" name="kernel-nothing-sm7635" remote="sfosasteroidspro" revision="sailfish" />
+  <project path="kernel/nothing/sm7635-modules" name="kernel-nothing-sm7635-modules" remote="sfosasteroidspro" revision="sailfish" />
+  <project path="kernel/nothing/sm7635-devicetrees" name="kernel-nothing-sm7635-devicetrees" remote="sfosasteroidspro" revision="sailfish" />
 </manifest>
